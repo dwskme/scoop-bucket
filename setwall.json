@@ -1,0 +1,19 @@
+{
+  "version": "0.6.0",
+  "description": "Fast, borderless, GPU-accelerated wallpaper picker",
+  "homepage": "https://github.com/dwskme/setwall",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/dwskme/setwall/releases/download/v0.6.0/setwall-windows-x86_64.zip",
+      "hash": "07a172c0ea5a7106b0e48bef0359a0fe9c053e1a714e01507f42683def26c369"
+    }
+  },
+  "bin": "setwall.exe",
+  "shortcuts": [
+    [
+      "setwall.exe",
+      "Setwall"
+    ]
+  ]
+}
